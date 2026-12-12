@@ -5,9 +5,8 @@
 <h2 align='center'>Discord Server - https://discord.gg/9xd4NvMzmb</h2>
 
 ## Who am I?
-I am snipe (notsniped). I am the owner and project-head of multiple services, including [isobot](https://github.com/PyBotDevs/isobot). I also own the [NKA Software Development](https://github.com/PyBotDevs) organization.
+I am snipe (notsniped). I am the owner and project-head of multiple services, including [isobot](https://github.com/nkaorg/isobot). I also own the [NKA Software Development](https://github.com/nkaorg) organization.
 If you want to collaborate or join NKA, head over to Discord and feel free to throw me a DM. (@notsniped)
-<h3>snipe's code rule: reduce (bloat), reuse and rewrite</h3>
 
 <hr>
  <center>
@@ -31,23 +30,21 @@ If you want to collaborate or join NKA, head over to Discord and feel free to th
 <hr>
 
 ### My current projects
-- [isobot](https://github.com/PyBotDevs/isobot) <sub><sub>good bot</sub></sub>
+- [isobot](https://github.com/nkaorg/isobot) <sub><sub>good bot</sub></sub>
 - [discord-snipe-bot](https://github.com/notsniped/discord-snipe-bot) <sub><sub>lets you snipe deleted or edited message content on discord</sub></sub>
-- [Water Reminder Bot](https://github.com/PyBotDevs/water-reminder-bot) <sub><sub>an automatic water reminder service for Discord users</sub></sub>
-- [SkyblockPy](https://github.com/PyBotDevs/skyblockpy) <sub><sub>A Python-based API wrapper for Hypixel Skyblock</sub></sub>
+- [Water Reminder Bot](https://github.com/nkaorg/water-reminder-bot) <sub><sub>an automatic water reminder service for Discord users</sub></sub>
+- [SkyblockPy](https://github.com/nkaorg/skyblockpy) <sub><sub>A Python-based API wrapper for Hypixel Skyblock</sub></sub>
 
 ### Links
 <b>Discord Server:</b> https://discord.gg/b5pz8T6Yjr
 
-<b>Instagram:</b> https://www.instagram.com/notsniped/
-
 ### My Stack
 * Visual Studio Code
 * Python, C on GCC (WSL)
-* Lenovo Yoga 7i (24G) on Windows 11
+* Lenovo Yoga 7i (24GiB) on Windows 11
 * iPhone 16e
 
-<h6>btw i use arch | Updated 15/10/2025</h6>
+<h6>btw i use arch | Updated 12/12/2026</h6>
 
 <!---
 notsniped/notsniped is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
